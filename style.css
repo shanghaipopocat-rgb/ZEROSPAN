@@ -91,3 +91,12 @@
 .magazine-full .magazine-article{max-width:760px;margin:auto}
 .magazine-full .magazine-article>p:first-child{margin-top:0}
 @media(max-width:700px){.media-report-header{grid-template-columns:100px minmax(0,1fr);gap:20px;margin-bottom:32px}.media-report-header .magazine-cover{width:100px}.media-report-header .media-heading h2{font-size:30px;line-height:36px;margin-bottom:12px}.media-report-header .media-heading .kicker{font-size:14px;line-height:20px;letter-spacing:0}.media-report-header .media-heading>p:last-child{font-size:14px;line-height:24px}.media .magazine-full{padding:24px 16px}}
+
+/* Preserve the centered media heading and original quote layout; add the cover at its left. */
+.media-report-header{position:relative;display:block;max-width:960px;min-height:232px;margin:0 auto 48px}
+.media-report-header .magazine-cover{position:absolute;left:0;top:50%;transform:translateY(-50%);width:160px;margin:0}
+.media-report-header .media-heading{text-align:center;padding:0 180px}
+.media-report-header .media-heading .kicker{font-size:12px;line-height:18px;letter-spacing:.15em;margin-bottom:16px}
+.media-report-header .media-heading h2{font-size:48px;line-height:1.9;margin-bottom:16px}
+.media-report-header .media-heading>p:last-child{font-size:14px;line-height:1.9}
+@media(max-width:700px){.media-report-header{min-height:0;display:grid;grid-template-columns:80px minmax(0,1fr);gap:16px;align-items:center;margin-bottom:40px}.media-report-header .magazine-cover{position:static;transform:none;width:80px}.media-report-header .media-heading{padding:0;text-align:center}.media-report-header .media-heading h2{font-size:36px;line-height:1.5;margin-bottom:12px}.media-report-header .media-heading .kicker{font-size:14px;line-height:20px;letter-spacing:0;margin-bottom:12px}.media-report-header .media-heading>p:last-child{font-size:14px;line-height:24px}}
