@@ -77,3 +77,6 @@
 .contact-wordmark{position:relative;overflow:hidden;width:280px;max-width:100%;aspect-ratio:514/112;margin:0 0 32px}
 .contact-wordmark img{position:absolute;max-width:none;width:112.840467%;height:auto;left:-4.280156%;top:-17.857143%}
 @media(max-width:700px){.contact-wordmark{width:240px}}
+
+/* Read the supplied AudioArt review directly on the page. */
+.magazine-article{min-width:0;max-width:100%}.magazine-article h4{font-size:24px;line-height:32px;font-weight:600;margin:40px 0 16px;color:var(--ink)}.magazine-article p{font-size:18px;line-height:1.9;margin:0 0 24px;text-wrap:wrap;overflow-wrap:break-word;word-break:normal}.magazine-full .magazine-copy{min-width:0}.magazine-full .magazine-cover{align-self:start}@media(max-width:700px){.magazine-article h4{font-size:20px;line-height:28px;margin-top:32px}.magazine-article p{font-size:18px;line-height:1.9}}
