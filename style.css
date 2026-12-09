@@ -118,3 +118,11 @@
 .magazine-full>.magazine-cover{float:left;width:160px;margin:0 32px 24px 0}
 .magazine-full .magazine-article{max-width:none;margin:0}
 @media(max-width:700px){.media-report-header{display:block;margin-bottom:24px}.media-report-header .media-heading h2{font-size:30px;line-height:36px}.media .media-quotes{gap:24px;margin:24px 0}.media .media-quotes blockquote p{font-size:20px;line-height:1.6}.magazine-full>.magazine-cover{float:none;width:150px;max-width:100%;margin:0 0 24px}}
+
+/* Align the quotations with the report panel and start sections below its cover. */
+.media-report-header .media-heading h2{font-size:48px;line-height:56px}
+.media-report-header .media-heading .kicker{font-size:14px;line-height:20px}
+.media-report-header .media-heading>p:last-child{font-size:16px;line-height:28px}
+.media .media-quotes{width:100%;max-width:960px;margin:32px auto;gap:40px}
+.magazine-article>h4:first-of-type{clear:both;padding-top:16px}
+@media(max-width:700px){.media-report-header .media-heading h2{font-size:36px;line-height:40px}.media-report-header .media-heading>p:last-child{font-size:14px;line-height:24px}.media .media-quotes{gap:24px;margin:24px auto}.magazine-article>h4:first-of-type{padding-top:0}}
