@@ -104,3 +104,17 @@
 /* Match report body type to the site body: desktop 16px, mobile 18px. */
 .magazine-article p{font-size:16px}
 @media(max-width:700px){.magazine-article p{font-size:18px}}
+
+/* Compact media heading; magazine cover now opens the white review panel. */
+.media-report-header{display:block;min-height:0;margin:0 auto 32px}
+.media-report-header .media-heading{padding:0;text-align:center}
+.media-report-header .media-heading .kicker{margin-bottom:8px}
+.media-report-header .media-heading h2{font-size:36px;line-height:40px;margin-bottom:12px}
+.media-report-header .media-heading>p:last-child{line-height:24px}
+.media .media-quotes{margin:32px 0;gap:40px}
+.media .media-quotes blockquote p{font-size:24px;line-height:1.6}
+.media .media-quotes cite{margin-top:16px}
+.magazine-full:after{content:"";display:block;clear:both}
+.magazine-full>.magazine-cover{float:left;width:160px;margin:0 32px 24px 0}
+.magazine-full .magazine-article{max-width:none;margin:0}
+@media(max-width:700px){.media-report-header{display:block;margin-bottom:24px}.media-report-header .media-heading h2{font-size:30px;line-height:36px}.media .media-quotes{gap:24px;margin:24px 0}.media .media-quotes blockquote p{font-size:20px;line-height:1.6}.magazine-full>.magazine-cover{float:none;width:150px;max-width:100%;margin:0 0 24px}}
