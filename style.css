@@ -100,3 +100,7 @@
 .media-report-header .media-heading h2{font-size:48px;line-height:1.9;margin-bottom:16px}
 .media-report-header .media-heading>p:last-child{font-size:14px;line-height:1.9}
 @media(max-width:700px){.media-report-header{min-height:0;display:grid;grid-template-columns:80px minmax(0,1fr);gap:16px;align-items:center;margin-bottom:40px}.media-report-header .magazine-cover{position:static;transform:none;width:80px}.media-report-header .media-heading{padding:0;text-align:center}.media-report-header .media-heading h2{font-size:36px;line-height:1.5;margin-bottom:12px}.media-report-header .media-heading .kicker{font-size:14px;line-height:20px;letter-spacing:0;margin-bottom:12px}.media-report-header .media-heading>p:last-child{font-size:14px;line-height:24px}}
+
+/* Match report body type to the site body: desktop 16px, mobile 18px. */
+.magazine-article p{font-size:16px}
+@media(max-width:700px){.magazine-article p{font-size:18px}}
