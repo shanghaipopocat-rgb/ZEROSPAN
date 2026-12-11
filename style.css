@@ -126,3 +126,7 @@
 .media .media-quotes{width:100%;max-width:960px;margin:32px auto;gap:40px}
 .magazine-article>h4:first-of-type{clear:both;padding-top:16px}
 @media(max-width:700px){.media-report-header .media-heading h2{font-size:36px;line-height:40px}.media-report-header .media-heading>p:last-child{font-size:14px;line-height:24px}.media .media-quotes{gap:24px;margin:24px auto}.magazine-article>h4:first-of-type{padding-top:0}}
+
+/* Each media quotation is followed by its original circular report image. */
+.media-quotes .quote-record{display:block;width:100%;margin-top:24px;padding:0;border:0;background:transparent}
+.media-quotes .quote-record img{display:block;width:100%;height:auto;margin:0}
